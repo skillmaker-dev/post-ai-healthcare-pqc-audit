@@ -1,0 +1,123 @@
+{
+  "protocol": "OpenSSL 3.5+ Non-Invasive Clinical PQC TLS Audit (X25519MLKEM768)",
+  "note": "Aggregated cohort-level counts only; individual hospital hostnames are intentionally omitted.",
+  "updated_utc": "2026-12-09T12:07:02.820331+00:00",
+  "snapshots": [
+    {
+      "date": "2026-12-03",
+      "timestamp_utc": "2026-12-03T15:46:15.390369+00:00",
+      "label": "T0_full_dec2026",
+      "total_listed": 380,
+      "reachable": 318,
+      "pqc_ready": 169,
+      "pqc_rate_pct": 53.1,
+      "tls13_count": 201,
+      "tls12_count": 117,
+      "cdn_mediated": {
+        "total": 131,
+        "pqc": 131,
+        "rate_pct": 100.0
+      },
+      "non_cdn": {
+        "total": 187,
+        "pqc": 38,
+        "rate_pct": 20.3
+      },
+      "certificates": {
+        "inspected": 225,
+        "pqc": 0,
+        "rsa": 134,
+        "ecdsa_p256": 91,
+        "uninspected": 93
+      },
+      "cohorts": {
+        "healthcare_ai_llm": {
+          "listed": 75,
+          "reachable": 75,
+          "pqc": 70,
+          "rate_pct": 93.3,
+          "tls12_only": 1
+        },
+        "telehealth_digital_health": {
+          "listed": 65,
+          "reachable": 65,
+          "pqc": 61,
+          "rate_pct": 93.8,
+          "tls12_only": 2
+        },
+        "hospital_web_portal": {
+          "listed": 40,
+          "reachable": 40,
+          "pqc": 31,
+          "rate_pct": 77.5,
+          "tls12_only": 4
+        },
+        "hospital_fhir_api": {
+          "listed": 200,
+          "reachable": 138,
+          "pqc": 7,
+          "rate_pct": 5.1,
+          "tls12_only": 110
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "timestamp_utc": "2026-12-09T12:07:02.820331+00:00",
+      "label": "T1_full_dec09_2026",
+      "total_listed": 380,
+      "reachable": 312,
+      "pqc_ready": 166,
+      "pqc_rate_pct": 53.2,
+      "tls13_count": 195,
+      "tls12_count": 117,
+      "cdn_mediated": {
+        "total": 127,
+        "pqc": 127,
+        "rate_pct": 100.0
+      },
+      "non_cdn": {
+        "total": 185,
+        "pqc": 39,
+        "rate_pct": 21.1
+      },
+      "certificates": {
+        "inspected": 218,
+        "pqc": 0,
+        "rsa": 129,
+        "ecdsa_p256": 89,
+        "uninspected": 94
+      },
+      "cohorts": {
+        "healthcare_ai_llm": {
+          "listed": 75,
+          "reachable": 72,
+          "pqc": 67,
+          "rate_pct": 93.1,
+          "tls12_only": 1
+        },
+        "telehealth_digital_health": {
+          "listed": 65,
+          "reachable": 65,
+          "pqc": 61,
+          "rate_pct": 93.8,
+          "tls12_only": 2
+        },
+        "hospital_web_portal": {
+          "listed": 40,
+          "reachable": 38,
+          "pqc": 30,
+          "rate_pct": 78.9,
+          "tls12_only": 3
+        },
+        "hospital_fhir_api": {
+          "listed": 200,
+          "reachable": 137,
+          "pqc": 8,
+          "rate_pct": 5.8,
+          "tls12_only": 111
+        }
+      }
+    }
+  ]
+}

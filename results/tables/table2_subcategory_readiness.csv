@@ -1,0 +1,18 @@
+cohort,sub_category,reachable_n,pqc_ready_n,pqc_rate_pct,ci95_low_pct,ci95_high_pct
+Healthcare AI & Clinical LLMs,medical_imaging_ai,16,16,100.0,80.6,100.0
+Healthcare AI & Clinical LLMs,ambient_clinical_scribe,15,13,86.7,62.1,96.3
+Healthcare AI & Clinical LLMs,genomics_precision_ai,14,14,100.0,78.5,100.0
+Healthcare AI & Clinical LLMs,clinical_decision_support,11,9,81.8,52.3,94.9
+Healthcare AI & Clinical LLMs,foundation_llm_api,10,10,100.0,72.2,100.0
+Healthcare AI & Clinical LLMs,clinical_operations_ai,6,6,100.0,61.0,100.0
+Healthcare AI & Clinical LLMs,clinical_llm_agent,3,2,66.7,20.8,93.9
+Telehealth & Digital Health,virtual_care,20,20,100.0,83.9,100.0
+Telehealth & Digital Health,mental_health_telehealth,15,14,93.3,70.2,98.8
+Telehealth & Digital Health,rpm_chronic_care,15,15,100.0,79.6,100.0
+Telehealth & Digital Health,ehr_saas,10,8,80.0,49.0,94.3
+Telehealth & Digital Health,digital_pharmacy,5,4,80.0,37.6,96.4
+Hospital Public Web Portals,academic_medical_center,27,21,77.8,59.2,89.4
+Hospital Public Web Portals,integrated_health_system,10,8,80.0,49.0,94.3
+Hospital Public Web Portals,fhir_reference_server,2,1,50.0,9.5,90.5
+Hospital Public Web Portals,national_health_system,1,1,100.0,20.7,100.0
+Production Hospital FHIR APIs,production_hl7_fhir_r4,138,7,5.1,2.5,10.1

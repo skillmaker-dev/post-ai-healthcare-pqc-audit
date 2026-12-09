@@ -1,0 +1,416 @@
+{
+  "snapshot_file": "results\\snapshots\\T0_full_dec2026_20261203T154614Z.csv",
+  "overall": {
+    "listed_n": 380,
+    "reachable_n": 318,
+    "pqc_ready_n": 169,
+    "pqc_rate_pct": 53.1,
+    "ci95_pct": [
+      47.7,
+      58.6
+    ],
+    "tls13_n": 201,
+    "tls13_pct": 63.2,
+    "tls12_only_n": 117,
+    "classical_fallback_allowed_n": 318,
+    "classical_fallback_allowed_pct": 100.0,
+    "pqc_leaf_certificates_n": 0
+  },
+  "across_cohort_chi2": {
+    "chi2": 229.488,
+    "df": 3,
+    "p_value": 1.784378317720549e-49
+  },
+  "pairwise_vs_fhir_fisher": [
+    {
+      "comparison": "Healthcare AI & Clinical LLMs vs. Production Hospital FHIR APIs",
+      "odds_ratio": 262.0,
+      "raw_p": 1.4788479819927692e-41,
+      "holm_p": 4.4365439459783074e-41
+    },
+    {
+      "comparison": "Telehealth & Digital Health vs. Production Hospital FHIR APIs",
+      "odds_ratio": 285.393,
+      "raw_p": 1.1298671657099726e-38,
+      "holm_p": 2.2597343314199453e-38
+    },
+    {
+      "comparison": "Hospital Public Web Portals vs. Production Hospital FHIR APIs",
+      "odds_ratio": 64.46,
+      "raw_p": 5.078283085877791e-20,
+      "holm_p": 5.078283085877791e-20
+    }
+  ],
+  "cdn_vs_direct": {
+    "cdn_pqc_n": 131,
+    "cdn_total_n": 131,
+    "cdn_rate_pct": 100.0,
+    "direct_pqc_n": 38,
+    "direct_total_n": 187,
+    "direct_rate_pct": 20.3,
+    "fisher_odds_ratio": "Inf",
+    "fisher_p_value": 5.6855028082858056e-55
+  },
+  "cdn_stratified_analysis": [
+    {
+      "stratum": "Stratum A: CDN/WAF-Mediated",
+      "cohort": "All Cohorts Combined",
+      "pqc_ready_n": 131,
+      "total_n": 131,
+      "rate_pct": 100.0,
+      "ci95_low_pct": 97.2,
+      "ci95_high_pct": 100.0,
+      "prevalence_ratio": "N/A",
+      "fisher_or": "Inf",
+      "or_ci95_low": "N/A",
+      "or_ci95_high": "N/A",
+      "raw_p": 5.6855028082858056e-55,
+      "holm_p": 5.6855028082858056e-55
+    },
+    {
+      "stratum": "Stratum B: No Detected CDN Header",
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "pqc_ready_n": 16,
+      "total_n": 21,
+      "rate_pct": 76.2,
+      "ci95_low_pct": 54.9,
+      "ci95_high_pct": 89.4,
+      "prevalence_ratio": 50.7,
+      "fisher_or": 209.6,
+      "or_ci95_low": 37.5,
+      "or_ci95_high": 1170.5,
+      "raw_p": 1.3603646826481035e-15,
+      "holm_p": 4.081094047944311e-15
+    },
+    {
+      "stratum": "Stratum B: No Detected CDN Header",
+      "cohort": "Telehealth & Digital Health",
+      "pqc_ready_n": 10,
+      "total_n": 14,
+      "rate_pct": 71.4,
+      "ci95_low_pct": 45.4,
+      "ci95_high_pct": 88.3,
+      "prevalence_ratio": 47.5,
+      "fisher_or": 163.8,
+      "or_ci95_low": 26.7,
+      "or_ci95_high": 1005.7,
+      "raw_p": 6.592220923736522e-11,
+      "holm_p": 1.3184441847473044e-10
+    },
+    {
+      "stratum": "Stratum B: No Detected CDN Header",
+      "cohort": "Hospital Public Web Portals",
+      "pqc_ready_n": 10,
+      "total_n": 19,
+      "rate_pct": 52.6,
+      "ci95_low_pct": 31.7,
+      "ci95_high_pct": 72.7,
+      "prevalence_ratio": 35.0,
+      "fisher_or": 72.8,
+      "or_ci95_low": 13.8,
+      "or_ci95_high": 383.4,
+      "raw_p": 4.037146526693526e-09,
+      "holm_p": 4.037146526693526e-09
+    },
+    {
+      "stratum": "Stratum B: No Detected CDN Header",
+      "cohort": "Production Hospital FHIR APIs",
+      "pqc_ready_n": 2,
+      "total_n": 133,
+      "rate_pct": 1.5,
+      "ci95_low_pct": 0.4,
+      "ci95_high_pct": 5.3,
+      "prevalence_ratio": 1.0,
+      "fisher_or": 1.0,
+      "or_ci95_low": "Ref",
+      "or_ci95_high": "Ref",
+      "raw_p": 1.0,
+      "holm_p": 1.0
+    }
+  ],
+  "cert_key_types": {
+    "RSA": 134,
+    "ECDSA-P256": 91,
+    "unknown": 93
+  },
+  "negotiated_groups": {
+    "X25519MLKEM768": 169,
+    "secp256r1": 96,
+    "x25519": 19,
+    "secp384r1": 32,
+    "unknown": 2
+  },
+  "cdn_providers": {
+    "Cloudflare": 96,
+    "Direct/Unknown": 187,
+    "Google Cloud/Edge": 3,
+    "AWS CloudFront": 22,
+    "Akamai": 4,
+    "Azure Front Door": 4,
+    "Imperva/Incapsula": 2
+  },
+  "table1": [
+    {
+      "cohort_key": "healthcare_ai_llm",
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "listed_n": 75,
+      "reachable_n": 75,
+      "pqc_ready_n": 70,
+      "pqc_rate_pct": 93.3,
+      "ci95_low_pct": 85.3,
+      "ci95_high_pct": 97.1,
+      "tls13_n": 74,
+      "tls13_pct": 98.7,
+      "tls12_only_n": 1,
+      "cdn_mediated_n": 54,
+      "cdn_mediated_pct": 72.0
+    },
+    {
+      "cohort_key": "telehealth_digital_health",
+      "cohort": "Telehealth & Digital Health",
+      "listed_n": 65,
+      "reachable_n": 65,
+      "pqc_ready_n": 61,
+      "pqc_rate_pct": 93.8,
+      "ci95_low_pct": 85.2,
+      "ci95_high_pct": 97.6,
+      "tls13_n": 63,
+      "tls13_pct": 96.9,
+      "tls12_only_n": 2,
+      "cdn_mediated_n": 51,
+      "cdn_mediated_pct": 78.5
+    },
+    {
+      "cohort_key": "hospital_web_portal",
+      "cohort": "Hospital Public Web Portals",
+      "listed_n": 40,
+      "reachable_n": 40,
+      "pqc_ready_n": 31,
+      "pqc_rate_pct": 77.5,
+      "ci95_low_pct": 62.5,
+      "ci95_high_pct": 87.7,
+      "tls13_n": 36,
+      "tls13_pct": 90.0,
+      "tls12_only_n": 4,
+      "cdn_mediated_n": 21,
+      "cdn_mediated_pct": 52.5
+    },
+    {
+      "cohort_key": "hospital_fhir_api",
+      "cohort": "Production Hospital FHIR APIs",
+      "listed_n": 200,
+      "reachable_n": 138,
+      "pqc_ready_n": 7,
+      "pqc_rate_pct": 5.1,
+      "ci95_low_pct": 2.5,
+      "ci95_high_pct": 10.1,
+      "tls13_n": 28,
+      "tls13_pct": 20.3,
+      "tls12_only_n": 110,
+      "cdn_mediated_n": 5,
+      "cdn_mediated_pct": 3.6
+    }
+  ],
+  "table2": [
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "medical_imaging_ai",
+      "reachable_n": 16,
+      "pqc_ready_n": 16,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 80.6,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "ambient_clinical_scribe",
+      "reachable_n": 15,
+      "pqc_ready_n": 13,
+      "pqc_rate_pct": 86.7,
+      "ci95_low_pct": 62.1,
+      "ci95_high_pct": 96.3
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "genomics_precision_ai",
+      "reachable_n": 14,
+      "pqc_ready_n": 14,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 78.5,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "clinical_decision_support",
+      "reachable_n": 11,
+      "pqc_ready_n": 9,
+      "pqc_rate_pct": 81.8,
+      "ci95_low_pct": 52.3,
+      "ci95_high_pct": 94.9
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "foundation_llm_api",
+      "reachable_n": 10,
+      "pqc_ready_n": 10,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 72.2,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "clinical_operations_ai",
+      "reachable_n": 6,
+      "pqc_ready_n": 6,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 61.0,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Healthcare AI & Clinical LLMs",
+      "sub_category": "clinical_llm_agent",
+      "reachable_n": 3,
+      "pqc_ready_n": 2,
+      "pqc_rate_pct": 66.7,
+      "ci95_low_pct": 20.8,
+      "ci95_high_pct": 93.9
+    },
+    {
+      "cohort": "Telehealth & Digital Health",
+      "sub_category": "virtual_care",
+      "reachable_n": 20,
+      "pqc_ready_n": 20,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 83.9,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Telehealth & Digital Health",
+      "sub_category": "mental_health_telehealth",
+      "reachable_n": 15,
+      "pqc_ready_n": 14,
+      "pqc_rate_pct": 93.3,
+      "ci95_low_pct": 70.2,
+      "ci95_high_pct": 98.8
+    },
+    {
+      "cohort": "Telehealth & Digital Health",
+      "sub_category": "rpm_chronic_care",
+      "reachable_n": 15,
+      "pqc_ready_n": 15,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 79.6,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Telehealth & Digital Health",
+      "sub_category": "ehr_saas",
+      "reachable_n": 10,
+      "pqc_ready_n": 8,
+      "pqc_rate_pct": 80.0,
+      "ci95_low_pct": 49.0,
+      "ci95_high_pct": 94.3
+    },
+    {
+      "cohort": "Telehealth & Digital Health",
+      "sub_category": "digital_pharmacy",
+      "reachable_n": 5,
+      "pqc_ready_n": 4,
+      "pqc_rate_pct": 80.0,
+      "ci95_low_pct": 37.6,
+      "ci95_high_pct": 96.4
+    },
+    {
+      "cohort": "Hospital Public Web Portals",
+      "sub_category": "academic_medical_center",
+      "reachable_n": 27,
+      "pqc_ready_n": 21,
+      "pqc_rate_pct": 77.8,
+      "ci95_low_pct": 59.2,
+      "ci95_high_pct": 89.4
+    },
+    {
+      "cohort": "Hospital Public Web Portals",
+      "sub_category": "integrated_health_system",
+      "reachable_n": 10,
+      "pqc_ready_n": 8,
+      "pqc_rate_pct": 80.0,
+      "ci95_low_pct": 49.0,
+      "ci95_high_pct": 94.3
+    },
+    {
+      "cohort": "Hospital Public Web Portals",
+      "sub_category": "fhir_reference_server",
+      "reachable_n": 2,
+      "pqc_ready_n": 1,
+      "pqc_rate_pct": 50.0,
+      "ci95_low_pct": 9.5,
+      "ci95_high_pct": 90.5
+    },
+    {
+      "cohort": "Hospital Public Web Portals",
+      "sub_category": "national_health_system",
+      "reachable_n": 1,
+      "pqc_ready_n": 1,
+      "pqc_rate_pct": 100.0,
+      "ci95_low_pct": 20.7,
+      "ci95_high_pct": 100.0
+    },
+    {
+      "cohort": "Production Hospital FHIR APIs",
+      "sub_category": "production_hl7_fhir_r4",
+      "reachable_n": 138,
+      "pqc_ready_n": 7,
+      "pqc_rate_pct": 5.1,
+      "ci95_low_pct": 2.5,
+      "ci95_high_pct": 10.1
+    }
+  ],
+  "table4": [
+    {
+      "api_host": "api.anthropic.com",
+      "pairs_n": 25,
+      "classical_median_ms": 157.42,
+      "pqc_median_ms": 154.19,
+      "paired_median_delta_ms": 2.24,
+      "paired_iqr_ms": 34.88,
+      "bootstrap_ci95_low_ms": -19.33,
+      "bootstrap_ci95_high_ms": 10.97,
+      "wilcoxon_p": 0.9368,
+      "overhead_vs_500ms_pct": 0.45,
+      "overhead_vs_1500ms_pct": 0.15,
+      "overhead_vs_3000ms_pct": 0.07,
+      "overhead_vs_5000ms_pct": 0.04
+    },
+    {
+      "api_host": "api.openai.com",
+      "pairs_n": 25,
+      "classical_median_ms": 168.41,
+      "pqc_median_ms": 167.54,
+      "paired_median_delta_ms": 11.75,
+      "paired_iqr_ms": 70.81,
+      "bootstrap_ci95_low_ms": -30.92,
+      "bootstrap_ci95_high_ms": 23.1,
+      "wilcoxon_p": 1.0,
+      "overhead_vs_500ms_pct": 2.35,
+      "overhead_vs_1500ms_pct": 0.78,
+      "overhead_vs_3000ms_pct": 0.39,
+      "overhead_vs_5000ms_pct": 0.23
+    },
+    {
+      "api_host": "generativelanguage.googleapis.com",
+      "pairs_n": 25,
+      "classical_median_ms": 154.56,
+      "pqc_median_ms": 175.75,
+      "paired_median_delta_ms": 14.02,
+      "paired_iqr_ms": 57.09,
+      "bootstrap_ci95_low_ms": -15.78,
+      "bootstrap_ci95_high_ms": 25.58,
+      "wilcoxon_p": 0.4908,
+      "overhead_vs_500ms_pct": 2.8,
+      "overhead_vs_1500ms_pct": 0.93,
+      "overhead_vs_3000ms_pct": 0.47,
+      "overhead_vs_5000ms_pct": 0.28
+    }
+  ]
+}

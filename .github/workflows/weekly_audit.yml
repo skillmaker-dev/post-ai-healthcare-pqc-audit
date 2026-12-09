@@ -1,0 +1,52 @@
+name: Weekly Clinical PQC TLS Audit
+
+on:
+  schedule:
+    # Run every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.14 (OpenSSL 3.5+)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Verify OpenSSL 3.5+ runtime
+        run: |
+          python -c "import ssl; print(ssl.OPENSSL_VERSION)"
+
+      - name: Run non-invasive 380-endpoint PQC TLS audit
+        run: |
+          LABEL="weekly_$(date -u +%Y%m%d)"
+          python scripts/scan_pqc_tls.py \
+            --input data/endpoints_full.csv \
+            --label "${LABEL}" \
+            --workers 16 \
+            --timeout 8.0
+
+      - name: Update aggregated GitHub Pages history.json
+        run: |
+          LATEST=$(ls -t results/snapshots/weekly_*.csv | head -n 1)
+          python scripts/update_dashboard_history.py "${LATEST}" --out docs/data/history.json
+
+      - name: Commit updated aggregated history (no per-host logs committed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/history.json
+          if git diff --cached --quiet; then
+            echo "No changes to docs/data/history.json"
+          else
+            git commit -m "Update weekly aggregated PQC TLS readiness ($(date -u +%Y-%m-%d))"
+            git push
+          fi

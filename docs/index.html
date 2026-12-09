@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Healthcare Post-Quantum TLS Readiness Tracker</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --panel: #f8fafc;
+      --teal: #0f766e;
+      --blue: #1d4ed8;
+      --slate: #64748b;
+      --rose: #be123c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 48px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.25; }
+    h2 { margin: 28px 0 10px; font-size: 17px; }
+    p { margin: 0 0 10px; color: var(--muted); }
+    .meta { font-size: 13px; color: var(--muted); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; background: var(--panel); padding: 1px 4px; border-radius: 3px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin: 16px 0 24px;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      background: var(--panel);
+    }
+    .card .label { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+    .card .val { font-size: 26px; font-weight: 700; line-height: 1.15; }
+    .card .sub { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+    .c-teal { color: var(--teal); }
+    .c-blue { color: var(--blue); }
+    .c-rose { color: var(--rose); }
+    .chart-box {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+      background: #fff;
+    }
+    svg.trend { width: 100%; height: auto; display: block; }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 8px;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    th { background: var(--panel); font-weight: 600; color: var(--ink); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .notice {
+      margin-top: 24px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--panel);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Healthcare Post-Quantum TLS Readiness Tracker</h1>
+      <p>Automated non-invasive longitudinal audit of hybrid <code>X25519MLKEM768</code> (NIST FIPS 203) support across 380 public healthcare endpoints using OpenSSL 3.5+.</p>
+      <div class="meta" id="updated">Loading latest snapshot…</div>
+    </header>
+
+    <section class="grid" id="cards"></section>
+
+    <section>
+      <h2>Longitudinal Readiness by Cohort</h2>
+      <div class="chart-box">
+        <svg id="trend" class="trend" viewBox="0 0 820 260" role="img" aria-label="Line chart of post-quantum TLS readiness by cohort over time"></svg>
+        <div class="legend">
+          <span><i style="background:#0f766e"></i>Healthcare AI &amp; LLMs</span>
+          <span><i style="background:#1d4ed8"></i>Telehealth &amp; Digital Health</span>
+          <span><i style="background:#64748b"></i>Hospital Public Portals</span>
+          <span><i style="background:#be123c"></i>Production Hospital FHIR APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Latest Snapshot Breakdown</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Cohort</th>
+              <th class="num">Listed</th>
+              <th class="num">Reachable</th>
+              <th class="num">PQC Ready</th>
+              <th class="num">PQC Rate</th>
+              <th class="num">TLS 1.2 Only</th>
+            </tr>
+          </thead>
+          <tbody id="cohort-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Snapshot History</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Date (UTC)</th>
+              <th class="num">Reachable</th>
+              <th class="num">Overall PQC</th>
+              <th class="num">AI &amp; LLMs</th>
+              <th class="num">Telehealth</th>
+              <th class="num">Portals</th>
+              <th class="num">FHIR APIs</th>
+              <th class="num">CDN vs. Non-CDN</th>
+            </tr>
+          </thead>
+          <tbody id="history-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="notice">
+      <strong>Responsible Reporting:</strong> This tracker publishes aggregated cohort-level statistics only. Individual hospital hostnames and per-endpoint configurations are intentionally omitted. Measurements perform read-only TLS handshakes and HTTP <code>HEAD /</code> requests with no authentication and no patient data.
+    </div>
+
+    <footer>
+      Companion tracker for the OpenSSL 3.5+ clinical post-quantum TLS auditing protocol. Data file: <a href="data/history.json"><code>data/history.json</code></a>.
+    </footer>
+  </div>
+
+  <script>
+    const COHORT_META = [
+      { key: "healthcare_ai_llm", label: "Healthcare AI & LLMs", color: "#0f766e" },
+      { key: "telehealth_digital_health", label: "Telehealth & Digital Health", color: "#1d4ed8" },
+      { key: "hospital_web_portal", label: "Hospital Public Portals", color: "#64748b" },
+      { key: "hospital_fhir_api", label: "Production Hospital FHIR APIs", color: "#be123c" },
+    ];
+
+    function renderChart(snaps) {
+      const svg = document.getElementById("trend");
+      const W = 820, H = 260, padL = 48, padR = 24, padT = 18, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const yPos = v => padT + plotH * (1 - v / 100);
+      const xPos = i => snaps.length === 1 ? padL + plotW / 2 : padL + (plotW * i) / (snaps.length - 1);
+
+      let out = "";
+      [0, 25, 50, 75, 100].forEach(v => {
+        const y = yPos(v);
+        out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2e8f0" stroke-width="1"/>`;
+        out += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#64748b">${v}%</text>`;
+      });
+
+      snaps.forEach((s, i) => {
+        const x = xPos(i);
+        out += `<text x="${x}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#475569">${s.date}</text>`;
+      });
+
+      COHORT_META.forEach(c => {
+        const pts = snaps.map((s, i) => `${xPos(i).toFixed(1)},${yPos(s.cohorts[c.key].rate_pct).toFixed(1)}`);
+        if (snaps.length > 1) {
+          out += `<polyline fill="none" stroke="${c.color}" stroke-width="2.2" points="${pts.join(" ")}"/>`;
+        }
+        snaps.forEach((s, i) => {
+          const v = s.cohorts[c.key].rate_pct;
+          out += `<circle cx="${xPos(i).toFixed(1)}" cy="${yPos(v).toFixed(1)}" r="4" fill="${c.color}"/>`;
+        });
+      });
+
+      svg.innerHTML = out;
+    }
+
+    fetch("data/history.json")
+      .then(r => r.json())
+      .then(data => {
+        const snaps = data.snapshots || [];
+        if (!snaps.length) return;
+        const latest = snaps[snaps.length - 1];
+        const fhir = latest.cohorts.hospital_fhir_api;
+        const ai = latest.cohorts.healthcare_ai_llm;
+
+        document.getElementById("updated").textContent =
+          `Latest scan: ${latest.date} (${latest.timestamp_utc}) · ${latest.reachable}/${latest.total_listed} endpoints reachable · ${snaps.length} snapshots archived`;
+
+        document.getElementById("cards").innerHTML = `
+          <div class="card">
+            <div class="label">Overall PQC Readiness</div>
+            <div class="val">${latest.pqc_rate_pct.toFixed(1)}%</div>
+            <div class="sub">${latest.pqc_ready} / ${latest.reachable} reachable hosts</div>
+          </div>
+          <div class="card">
+            <div class="label">Healthcare AI &amp; LLMs</div>
+            <div class="val c-teal">${ai.rate_pct.toFixed(1)}%</div>
+            <div class="sub">${ai.pqc} / ${ai.reachable} reachable</div>
+          </div>
+          <div class="card">
+            <div class="label">Hospital FHIR R4 APIs</div>
+            <div class="val c-rose">${fhir.rate_pct.toFixed(1)}%</div>
+            <div class="sub">${fhir.pqc} / ${fhir.reachable} reachable (${fhir.tls12_only} TLS 1.2 only)</div>
+          </div>
+          <div class="card">
+            <div class="label">CDN vs. Non-CDN</div>
+            <div class="val c-blue">${latest.cdn_mediated.rate_pct.toFixed(0)}% / ${latest.non_cdn.rate_pct.toFixed(1)}%</div>
+            <div class="sub">PQC leaf certs: ${latest.certificates.pqc} / ${latest.certificates.inspected}</div>
+          </div>
+        `;
+
+        document.getElementById("cohort-table").innerHTML = COHORT_META.map(c => {
+          const row = latest.cohorts[c.key];
+          return `<tr>
+            <td><strong>${c.label}</strong></td>
+            <td class="num">${row.listed}</td>
+            <td class="num">${row.reachable}</td>
+            <td class="num">${row.pqc}</td>
+            <td class="num"><strong>${row.rate_pct.toFixed(1)}%</strong></td>
+            <td class="num">${row.tls12_only}</td>
+          </tr>`;
+        }).join("");
+
+        document.getElementById("history-table").innerHTML = [...snaps].reverse().map(s => `
+          <tr>
+            <td>${s.date}</td>
+            <td class="num">${s.reachable}/${s.total_listed}</td>
+            <td class="num"><strong>${s.pqc_rate_pct.toFixed(1)}%</strong> (${s.pqc_ready})</td>
+            <td class="num">${s.cohorts.healthcare_ai_llm.rate_pct.toFixed(1)}%</td>
+            <td class="num">${s.cohorts.telehealth_digital_health.rate_pct.toFixed(1)}%</td>
+            <td class="num">${s.cohorts.hospital_web_portal.rate_pct.toFixed(1)}%</td>
+            <td class="num">${s.cohorts.hospital_fhir_api.rate_pct.toFixed(1)}%</td>
+            <td class="num">${s.cdn_mediated.rate_pct.toFixed(0)}% / ${s.non_cdn.rate_pct.toFixed(1)}%</td>
+          </tr>
+        `).join("");
+
+        renderChart(snaps);
+      })
+      .catch(err => {
+        document.getElementById("updated").textContent = "Could not load data/history.json: " + err;
+      });
+  </script>
+</body>
+</html>

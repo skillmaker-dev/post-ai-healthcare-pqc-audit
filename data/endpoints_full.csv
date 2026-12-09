@@ -1,0 +1,381 @@
+endpoint_id,organization,domain,port,cohort,sub_category,country,notes
+FHIR-001,Baptist Health (Arkansas),api.baptist-health.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-002,Cleveland Clinic,api.ccf.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-003,Valley Health Systems,api.valleyhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-004,Sutter Health,apiservices.sutterhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-005,King's Daughters Medical Center,arrprd.kdmc.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-006,Metro Health - Michigan,arrprd.metrohealth.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-007,Memorial Hospital and Health Care Center,arrprd.mhhcc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-008,Southeast Health,arrprd.southeasthealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-009,OhioHealth,ccpintconfg.ohiohealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-010,"Mercy Health - OH, KY",chperx.health-partners.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-011,Care New England,cnesp001.carene.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-012,Virginia Hospital Center,common.virginiahospitalcenter.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-013,Cedars-Sinai Health System,cslinkmobile.csmc.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-014,Dartmouth-Hitchcock,edhwebportal.hitchcock.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-015,Monument Health,ehrmobile.monument.health,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-016,Boston Medical Center,emerge-soap1.bmc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-017,"Riverside Health System (Newport News, VA)",ep-rpfg.rivhs.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-018,Golden Valley Health Centers,ep-rps.gvhc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-019,Cottage Health,eparp.sbch.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-020,Rady Children's,epcppxl1.rchsd.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-021,UPMC Central PA,epic-arr.pinnaclehealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-022,Watson Clinic,epic-arr.watsonclinicad.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-023,Trinity Health,epic-ext.trinity-health.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-024,"Mercy Health (Arkansas, Louisiana, Mississippi and Texas)",epic-fhir.mercy.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-025,WakeMed Health and Hospitals,epic-soap.wakemed.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-026,Garnet Health,epic.garnethealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-027,Eisenhower Medical Center,epicarr.emc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-028,Cigna Medical Group,epicarr.healthcare.cigna.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-029,OptumCare East,epicarr.optum.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-030,Rochester Regional Health,epicarr.rochesterregional.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-031,Lee Health,epicedi.leememorial.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-032,Mount Sinai Medical Center,epicfhir.msmc.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-033,NYU Langone Medical Center,epicfhir.nyumc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-034,QuadMed,epicicfore.quadmedical.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-035,Cambridge Health Alliance,epicmobile.challiance.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-036,Ascension Illinois,epicmobile.presencehealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-037,Children's Hospital of Philadelphia,epicnsproxy.chop.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-038,OptumCare West,epicpnwarr.optum.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-039,Trinity Health of New England,epicprdext.stfranciscare.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-040,Columbus Regional Health,epicprdproxy.crh.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-041,Parkview Health,epicprod-mobile.parkview.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-042,Columbia Physicians,epicproxy-pub.et1089.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-043,Ardent,epicproxy.ardenthealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-044,Brookwood Baptist Health,epicproxy.bhsala.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-045,Baylor Scott & White,epicproxy.bswhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-046,Aurora Health Care - LiveWell,epicproxy.et0301.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-047,Carle Foundation Hospital & Physician Group,epicproxy.et0316.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-048,University of California San Diego,epicproxy.et0502.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-049,Cooper University Health Care,epicproxy.et0578.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-050,Tampa General Hospital,epicproxy.et0761.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-051,Children's Wisconsin,epicproxy.et0815.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-052,Franciscan Missionaries of Our Lady Health System,epicproxy.et0830.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-053,Johns Hopkins Medicine,epicproxy.et0842.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-054,One Brooklyn Health System,epicproxy.et0883.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-055,BJC & Washington University,epicproxy.et0965.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-056,Erlanger Health System,epicproxy.et0967.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-057,Scottish Rite for Children,epicproxy.et0970.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-058,AnMed Health,epicproxy.et0971.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-059,UConn Health,epicproxy.et0996.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-060,Charlotte Eye Ear Nose & Throat Associates,epicproxy.et1001.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-061,Main Line Health,epicproxy.et1007.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-062,Virtua Health,epicproxy.et1017.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-063,St. Charles Health System,epicproxy.et1030.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-064,Enloe Health,epicproxy.et1034.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-065,Arkansas Children's,epicproxy.et1036.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-066,"Acumen Physician Solutions, LLC.",epicproxy.et1041.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-067,Premise Health,epicproxy.et1052.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-068,Mary Washington Healthcare,epicproxy.et1055.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-069,Molina Care Connections,epicproxy.et1057.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-070,Meritus,epicproxy.et1062.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-071,Olmsted Medical Center,epicproxy.et1077.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-072,UI Health,epicproxy.et1085.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-073,DaVita Physician Solutions,epicproxy.et1087.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-074,United Regional Health Care System,epicproxy.et1096.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-075,Middlesex Hospital,epicproxy.et1124.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-076,United Health Services New York (NYUHS),epicproxy.et1127.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-077,Altais,epicproxy.et1138.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-078,Catholic Health System (Buffalo),epicproxy.et1144.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-079,Salinas Valley Memorial Healthcare Systems,epicproxy.et1146.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-080,Cape Cod Healthcare,epicproxy.et1149.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-081,New Jersey Urology,epicproxy.et1153.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-082,Planned Parenthood,epicproxy.et1154.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-083,RWJBarnabas Health,epicproxy.et1157.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-084,CommUnityCare Health Centers,epicproxy.et1164.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-085,OU Health,epicproxy.et1181.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-086,Hoag Memorial Hospital Presbyterian,epicproxy.et1197.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-087,VCU Health,epicproxy.et1200.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-088,Baptist Health - Northeast Florida,epicproxy.et1206.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-089,Muscogee - Creek Nation Department of Health,epicproxy.et1221.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-090,George Washington University Medical Faculty Associates,epicproxy.et1222.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-091,El Rio Health,epicproxy.et1240.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-092,Aspen Valley Hospital,epicproxy.et1254.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-093,Health Choice Network,epicproxy.et1256.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-094,Sharp HealthCare,epicproxy.et1275.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-095,KeyCare,epicproxy.et1284.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-096,Duly Health and Care,epicproxy.et1296.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-097,Valley Health System (VA),epicproxy.et1320.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-098,Midwestern University,epicproxy.et1329.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-099,Florida Health Care Plans,epicproxy.et1359.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-100,HealthPoint,epicproxy.et1395.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-101,West Bend Family Medicine,epicproxy.et4001.epichosted.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-102,The University of Vermont Health Network,epicproxy.uvmhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-103,Emory Healthcare,epicrp-prd.eushc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-104,FirstHealth of the Carolinas,epicrp.firsthealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-105,Oklahoma Heart Hospital,epicrp.okheart.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-106,Inova Health System,epicrpprd.inova.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-107,Shannon Health,epicrpx.shannonhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-108,Altru Health System,epicsoap.altru.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-109,UF Health,epicsoap.shands.ufl.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-110,WellStar,epicsoap.wellstar.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-111,Mount Sinai Health System,epicsoapproxyprd.mountsinai.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-112,Bayhealth Medical Center,epproxy.bayhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-113,Access Community Health Network,eprescribing.accesscommunityhealth.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-114,"Children's Hospital and Medical Center, Omaha Nebraska",eproxy1.chsomaha.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-115,Cone Health,epsoap.conehealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-116,AdvantageCare Physicians,epwebapps.acpny.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-117,University of Rochester Medical Center,ercd-sproxy.urmc.rochester.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-118,Community Health Network,esp.ecommunity.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-119,FastMed,external.fastmed.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-120,Buffalo Medical Group,fhir.buffalomedicalgroup.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-121,Children's Health System of Texas,fhir.childrens.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-122,Children's Hospital Colorado,fhir.childrenscolorado.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-123,Pediatric Physicians Organization at Children's,fhir.chppoc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-124,Baylor College of Medicine,fhir.clinical.bcm.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-125,UW Medicine (Washington),fhir.epic.medical.washington.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-126,Genesis Healthcare System,fhir.genesishcs.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-127,The Guthrie Clinic,fhir.guthrie.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-128,Jefferson Health,fhir.jefferson.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-129,John Muir Health,fhir.johnmuirhealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-130,Beth Israel Lahey Health,fhir.laheyhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-131,Spectrum Health Lakeland,fhir.lakelandregional.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-132,The University of Texas MD Anderson Cancer Center,fhir.mdanderson.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-133,Mohawk Valley Health System,fhir.mvhealthsystem.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-134,Optum Care Washington,fhir.myeverettclinic.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-135,Samaritan Health Services,fhir.samhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-136,SSM Health,fhir.ssmhc.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-137,TMC HealthCare,fhir.tmcaz.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-138,Edward-Elmhurst Healthcare,fhirprd.edward.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-139,Medical University of South Carolina,fhirprod.musc.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-140,Akron Children's Hospital,haiku-canto-prod.chmca.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-141,Sparrow Health System,haiku.sparrow.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-142,Waco Family Medicine (Heart of Texas Community Health Center),haiku.wacofhc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-143,Providence Health & Services - Alaska,haikuak.providence.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-144,Providence Health & Services - Oregon/California,haikuor.providence.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-145,Providence Health & Services - Washington/Montana,haikuwa.providence.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-146,UVA Health System,hscsesoap.hscs.virginia.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-147,Atrius Health,iatrius.atriushealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-148,University of Toledo,icon.utoledo.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-149,Contra Costa,icproxy.mycclink.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-150,Carelon,interconnect.carelonhealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-151,LCMC Health,interconnect.lcmchealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-152,Kettering Health Network,khnarr.ketthealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-153,Hackensack Meridian Health,mepic.hmhn.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-154,North Memorial Health,minerva.northmemorial.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-155,The Queen's Health Systems,mobileapps.queens.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-156,Texas Children's,mobileapps.texaschildrens.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-157,Austin Regional Clinic,mobileprod.arcmd.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-158,St. Joseph Hospital Health Center,mobileproxy.sjhsyr.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-159,Beaumont Health,moc.beaumont.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-160,HCA Mountain,mountainstarhealthfhirprd.app.medcity.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-161,University of Iowa Health Care,myepicapps.uihealthcare.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-162,Yale New Haven Health System,patientfhirapis.ynhh.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-163,Vidant Health,prd-proxy.vidanthealth.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-164,Loma Linda University Health and CareConnect Partners,prd.lluh.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-165,Leon Medical Centers,prodinterconnect.leonmedicalcenters.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-166,Washington Health,psacesoap.whhs.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-167,Saint Francis Healthcare System (Manual),reverseproxy.sfmc.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-168,Bozeman Health,revproxy.bh.bozemanhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-169,Innovage,rp.innovage.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-170,CHI Memorial,rpsouth.catholichealth.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-171,Premier Health,rx.premierhealthpartners.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-172,Baptist Memorial Health Care,rxedi.bmhcc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-173,Gundersen Health System,scproxy.gundersenhealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-174,Riverside Medical Clinic,sf1.rmcps.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-175,Overlake Hospital Medical Center,sfd.overlakehospital.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-176,Cheyenne Regional Medical Center,soap.crmcwy.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-177,University Health Care System,soap.uhcs.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-178,Hattiesburg Clinic and Forrest General Hospital,soapprod.hattiesburgclinic.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-179,The Vancouver Clinic,soapprod.tvc.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-180,Atlantic Health,soapproxy.atlantichealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-181,PeaceHealth,soapproxy.peacehealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-182,University of Mississippi Medical Center,soapproxy.umc.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-183,The Christ Hospital,soapproxyprod.thechristhospital.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-184,University of Colorado Health,ss.uch.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-185,South Shore Health System,sshic.southshorehealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-186,OSF HealthCare,ssproxy.osfhealthcare.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-187,HCA Central and West Texas,stdavidsfhirprd.app.medcity.net,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-188,Ascension Providence,stofo.providence-waco.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-189,Grady Health System,surescripts.gmh.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-190,University of Arkansas for Medical Sciences,ucsoap.uams.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-191,University Hospitals Cleveland,uhhsportal.uhhospitals.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-192,UCSF Benioff Children's Hospital,unified-api.ucsf.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-193,Atrium Health Wake Forest Baptist,w1soap.wakehealth.edu,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-194,Sansum Clinic,wavesurescripts.sansumclinic.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-195,Allina Health System,webproxy.allina.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-196,Powers Health,webproxy.comhs.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-197,Hawaii Pacific Health,webservices.hawaiipacifichealth.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-198,Childrens's Healthcare of Atlanta,wpprod.choa.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-199,Northeast Georgia Health System,wpprod.nghs.com,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+FHIR-200,Yuma Regional Medical Center,yrmccare1.yumaregional.org,443,hospital_fhir_api,production_hl7_fhir_r4,US,Official Epic R4 public hospital FHIR endpoint directory
+AI-001,OpenAI API,api.openai.com,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-002,Anthropic API,api.anthropic.com,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-003,Google Gemini API,generativelanguage.googleapis.com,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-004,Cohere API,api.cohere.com,443,healthcare_ai_llm,foundation_llm_api,CA,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-005,Mistral AI API,api.mistral.ai,443,healthcare_ai_llm,foundation_llm_api,FR,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-006,Groq API,api.groq.com,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-007,Together AI API,api.together.xyz,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-008,Perplexity API,api.perplexity.ai,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-009,Hugging Face,huggingface.co,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-010,AWS Bedrock Docs/Console,bedrock.us-east-1.amazonaws.com,443,healthcare_ai_llm,foundation_llm_api,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-011,Abridge,www.abridge.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-012,Ambience Healthcare,www.ambiencehealthcare.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-013,Nabla,www.nabla.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-014,Suki AI,www.suki.ai,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-015,Augmedix,www.augmedix.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-016,DeepScribe,www.deepscribe.ai,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-017,Heidi Health,www.heidihealth.com,443,healthcare_ai_llm,ambient_clinical_scribe,AU,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-018,Freed AI,www.getfreed.ai,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-019,Nuance / Microsoft Dragon,www.nuance.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-020,Corti AI,www.corti.ai,443,healthcare_ai_llm,ambient_clinical_scribe,DK,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-021,Commure,www.commure.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-022,Notable Health,www.notablehealth.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-023,Regard AI,regard.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-024,Sunoh AI,sunoh.ai,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-025,Twofold Health,www.trytwofold.com,443,healthcare_ai_llm,ambient_clinical_scribe,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-026,Hippocratic AI,www.hippocraticai.com,443,healthcare_ai_llm,clinical_llm_agent,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-027,OpenEvidence,www.openevidence.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-028,Glass Health,glass.health,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-029,Ada Health,ada.com,443,healthcare_ai_llm,clinical_decision_support,DE,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-030,K Health,khealth.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-031,Infermedica,infermedica.com,443,healthcare_ai_llm,clinical_decision_support,PL,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-032,Symptomate,symptomate.com,443,healthcare_ai_llm,clinical_decision_support,PL,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-033,Kahuna / Doximity,www.doximity.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-034,UpToDate / Wolters Kluwer,www.uptodate.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-035,Isabel Healthcare,www.isabelhealthcare.com,443,healthcare_ai_llm,clinical_decision_support,UK,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-036,Curai Health,curaihealth.com,443,healthcare_ai_llm,clinical_llm_agent,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-037,Merative,www.merative.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-038,Pieces Technologies,piecestech.com,443,healthcare_ai_llm,clinical_llm_agent,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-039,SmarterDx,www.smarterdx.com,443,healthcare_ai_llm,clinical_decision_support,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-040,Qventus,www.qventus.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-041,LeanTaaS,leantaas.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-042,Olive / Waystar,www.waystar.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-043,Akasa,akasa.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-044,Cohere Health,www.coherehealth.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-045,CodaMetrix,www.codametrix.com,443,healthcare_ai_llm,clinical_operations_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-046,Viz.ai,www.viz.ai,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-047,Aidoc,www.aidoc.com,443,healthcare_ai_llm,medical_imaging_ai,IL,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-048,Qure.ai,www.qure.ai,443,healthcare_ai_llm,medical_imaging_ai,IN,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-049,Lunit,www.lunit.io,443,healthcare_ai_llm,medical_imaging_ai,KR,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-050,Paige AI,paige.ai,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-051,PathAI,www.pathai.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-052,Rad AI,www.radai.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-053,Butterfly Network,www.butterflynetwork.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-054,HeartFlow,www.heartflow.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-055,Cleerly,cleerlyhealth.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-056,Subtle Medical,subtlemedical.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-057,RapidAI,www.rapidai.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-058,Harrison.ai,harrison.ai,443,healthcare_ai_llm,medical_imaging_ai,AU,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-059,Annalise.ai,annalise.ai,443,healthcare_ai_llm,medical_imaging_ai,AU,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-060,Gleamer,www.gleamer.ai,443,healthcare_ai_llm,medical_imaging_ai,FR,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-061,Proscia,proscia.com,443,healthcare_ai_llm,medical_imaging_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-062,Tempus AI,www.tempus.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-063,Flatiron Health,flatiron.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-064,Foundation Medicine,www.foundationmedicine.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-065,Guardant Health,guardanthealth.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-066,Natera,www.natera.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-067,Color Health,www.color.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-068,Freenome,www.freenome.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-069,GRAIL,grail.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-070,Recursion Pharmaceuticals,www.recursion.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-071,Insilico Medicine,insilico.com,443,healthcare_ai_llm,genomics_precision_ai,HK,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-072,Owkin,www.owkin.com,443,healthcare_ai_llm,genomics_precision_ai,FR,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-073,ConcertAI,www.concertai.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-074,Komodo Health,www.komodohealth.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+AI-075,TriNetX,trinetx.com,443,healthcare_ai_llm,genomics_precision_ai,US,Healthcare AI / Clinical LLM / Imaging AI platform
+TELE-001,Teladoc Health,www.teladochealth.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-002,Amwell,business.amwell.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-003,Doxy.me,doxy.me,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-004,MDLIVE,www.mdlive.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-005,Doctor On Demand,doctorondemand.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-006,Included Health,includedhealth.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-007,One Medical,www.onemedical.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-008,Carbon Health,carbonhealth.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-009,Ro Health,ro.co,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-010,Hims & Hers,www.hims.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-011,PlushCare,plushcare.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-012,Sesame Care,sesamecare.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-013,Maven Clinic,www.mavenclinic.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-014,Tia Health,asktia.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-015,Kindbody,kindbody.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-016,Kry / Livi,www.kry.se,443,telehealth_digital_health,virtual_care,SE,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-017,Doctolib,www.doctolib.fr,443,telehealth_digital_health,virtual_care,FR,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-018,Zocdoc,www.zocdoc.com,443,telehealth_digital_health,virtual_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-019,Practo,www.practo.com,443,telehealth_digital_health,virtual_care,IN,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-020,Halodoc,www.halodoc.com,443,telehealth_digital_health,virtual_care,ID,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-021,BetterHelp,www.betterhelp.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-022,Talkspace,www.talkspace.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-023,Lyra Health,www.lyrahealth.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-024,Spring Health,www.springhealth.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-025,Headway,headway.co,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-026,Alma,helloalma.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-027,Grow Therapy,growtherapy.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-028,Rula Health,www.rula.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-029,Brightside Health,www.brightside.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-030,Cerebral,cerebral.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-031,SimplePractice,www.simplepractice.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-032,Headspace Health,www.headspace.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-033,Calm Health,www.calm.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-034,Woebot Health,woebothealth.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-035,Quartet Health,www.quartethealth.com,443,telehealth_digital_health,mental_health_telehealth,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-036,Omada Health,www.omadahealth.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-037,Virta Health,www.virtahealth.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-038,Hinge Health,www.hingehealth.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-039,Sword Health,swordhealth.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-040,Noom,www.noom.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-041,Dexcom,www.dexcom.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-042,iRhythm Technologies,www.irhythmtech.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-043,Biofourmis,www.biofourmis.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-044,AliveCor,www.alivecor.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-045,Withings,www.withings.com,443,telehealth_digital_health,rpm_chronic_care,FR,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-046,Oura Health,ouraring.com,443,telehealth_digital_health,rpm_chronic_care,FI,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-047,WHOOP,www.whoop.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-048,ResMed,www.resmed.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-049,Tandem Diabetes,www.tandemdiabetes.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-050,Insulet,www.insulet.com,443,telehealth_digital_health,rpm_chronic_care,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-051,GoodRx,www.goodrx.com,443,telehealth_digital_health,digital_pharmacy,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-052,Alto Pharmacy,www.alto.com,443,telehealth_digital_health,digital_pharmacy,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-053,Capsule Pharmacy,www.capsule.com,443,telehealth_digital_health,digital_pharmacy,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-054,Cost Plus Drugs,www.costplusdrugs.com,443,telehealth_digital_health,digital_pharmacy,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-055,Amazon Pharmacy,pharmacy.amazon.com,443,telehealth_digital_health,digital_pharmacy,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-056,athenahealth,www.athenahealth.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-057,Veeva Systems,www.veeva.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-058,Veradigm,www.veradigm.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-059,eClinicalWorks,www.eclinicalworks.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-060,NextGen Healthcare,www.nextgen.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-061,DrChrono,www.drchrono.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-062,Healthie,www.gethealthie.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-063,Particle Health,www.particlehealth.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-064,Redox Engine,www.redoxengine.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+TELE-065,Health Gorilla,www.healthgorilla.com,443,telehealth_digital_health,ehr_saas,US,Telehealth / Mental Health / RPM / Digital Health platform
+PORTAL-001,Mayo Clinic,www.mayoclinic.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-002,Cleveland Clinic,my.clevelandclinic.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-003,Johns Hopkins Medicine,www.hopkinsmedicine.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-004,Mass General Brigham,www.massgeneralbrigham.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-005,Stanford Health Care,stanfordhealthcare.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-006,UCLA Health,www.uclahealth.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-007,UCSF Health,www.ucsfhealth.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-008,NYU Langone Health,nyulangone.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-009,Mount Sinai Health System,www.mountsinai.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-010,NewYork-Presbyterian,www.nyp.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-011,Cedars-Sinai,www.cedars-sinai.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-012,Northwestern Medicine,www.nm.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-013,Penn Medicine,www.pennmedicine.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-014,Michigan Medicine,www.uofmhealth.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-015,Duke Health,www.dukehealth.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-016,MD Anderson Cancer Center,www.mdanderson.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-017,Memorial Sloan Kettering,www.mskcc.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-018,Boston Children's Hospital,www.childrenshospital.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-019,CHOP,www.chop.edu,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-020,Mayo Clinic Health System,www.mayoclinichealthsystem.org,443,hospital_web_portal,academic_medical_center,US,Major hospital / health-system public web portal
+PORTAL-021,Kaiser Permanente,healthy.kaiserpermanente.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-022,HCA Healthcare,hcahealthcare.com,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-023,CommonSpirit Health,www.commonspirit.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-024,Ascension Health,healthcare.ascension.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-025,Providence Health,www.providence.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-026,Intermountain Health,intermountainhealthcare.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-027,Geisinger Health,www.geisinger.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-028,Sutter Health,www.sutterhealth.org,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-029,UPMC,www.upmc.com,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-030,Baylor Scott & White,www.bswhealth.com,443,hospital_web_portal,integrated_health_system,US,Major hospital / health-system public web portal
+PORTAL-031,NHS UK,www.nhs.uk,443,hospital_web_portal,national_health_system,UK,Major hospital / health-system public web portal
+PORTAL-032,Charite Berlin,www.charite.de,443,hospital_web_portal,academic_medical_center,DE,Major hospital / health-system public web portal
+PORTAL-033,Karolinska University Hospital,www.karolinska.se,443,hospital_web_portal,academic_medical_center,SE,Major hospital / health-system public web portal
+PORTAL-034,AP-HP Paris,www.aphp.fr,443,hospital_web_portal,academic_medical_center,FR,Major hospital / health-system public web portal
+PORTAL-035,Toronto General / UHN,www.uhn.ca,443,hospital_web_portal,academic_medical_center,CA,Major hospital / health-system public web portal
+PORTAL-036,SickKids Toronto,www.sickkids.ca,443,hospital_web_portal,academic_medical_center,CA,Major hospital / health-system public web portal
+PORTAL-037,SingHealth,www.singhealth.com.sg,443,hospital_web_portal,academic_medical_center,SG,Major hospital / health-system public web portal
+PORTAL-038,Sheba Medical Center,www.shebaonline.org,443,hospital_web_portal,academic_medical_center,IL,Major hospital / health-system public web portal
+PORTAL-039,Epic FHIR Sandbox,fhir.epic.com,443,hospital_web_portal,fhir_reference_server,US,Major hospital / health-system public web portal
+PORTAL-040,HAPI FHIR Public Server,hapi.fhir.org,443,hospital_web_portal,fhir_reference_server,CA,Major hospital / health-system public web portal

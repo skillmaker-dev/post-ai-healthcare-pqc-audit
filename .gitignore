@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Internal notes, templates, manuscripts & local build files
+PAPER_READY_PACKAGE.md
+RESEARCH_BLUEPRINT.md
+STYLE_AND_SUBMISSION_GUIDE.md
+data/endpoints_template.csv
+manuscript/
+manuscript_methodsx/
+results/snapshots/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+api_host,pairs_n,classical_median_ms,pqc_median_ms,paired_median_delta_ms,paired_iqr_ms,bootstrap_ci95_low_ms,bootstrap_ci95_high_ms,wilcoxon_p,overhead_vs_500ms_pct,overhead_vs_1500ms_pct,overhead_vs_3000ms_pct,overhead_vs_5000ms_pct
+api.anthropic.com,25,157.42,154.19,2.24,34.88,-19.33,10.97,0.9368,0.45,0.15,0.07,0.04
+api.openai.com,25,168.41,167.54,11.75,70.81,-30.92,23.1,1.0,2.35,0.78,0.39,0.23
+generativelanguage.googleapis.com,25,154.56,175.75,14.02,57.09,-15.78,25.58,0.4908,2.8,0.93,0.47,0.28

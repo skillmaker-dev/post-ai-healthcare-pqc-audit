@@ -1,0 +1,5 @@
+cohort_key,cohort,listed_n,reachable_n,pqc_ready_n,pqc_rate_pct,ci95_low_pct,ci95_high_pct,tls13_n,tls13_pct,tls12_only_n,cdn_mediated_n,cdn_mediated_pct
+healthcare_ai_llm,Healthcare AI & Clinical LLMs,75,75,70,93.3,85.3,97.1,74,98.7,1,54,72.0
+telehealth_digital_health,Telehealth & Digital Health,65,65,61,93.8,85.2,97.6,63,96.9,2,51,78.5
+hospital_web_portal,Hospital Public Web Portals,40,40,31,77.5,62.5,87.7,36,90.0,4,21,52.5
+hospital_fhir_api,Production Hospital FHIR APIs,200,138,7,5.1,2.5,10.1,28,20.3,110,5,3.6

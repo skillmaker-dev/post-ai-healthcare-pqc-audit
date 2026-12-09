@@ -1,0 +1,6 @@
+stratum,cohort,pqc_ready_n,total_n,rate_pct,ci95_low_pct,ci95_high_pct,prevalence_ratio,fisher_or,or_ci95_low,or_ci95_high,raw_p,holm_p
+Stratum A: CDN/WAF-Mediated,All Cohorts Combined,131,131,100.0,97.2,100.0,N/A,Inf,N/A,N/A,5.6855028082858056e-55,5.6855028082858056e-55
+Stratum B: No Detected CDN Header,Healthcare AI & Clinical LLMs,16,21,76.2,54.9,89.4,50.7,209.6,37.5,1170.5,1.3603646826481035e-15,4.081094047944311e-15
+Stratum B: No Detected CDN Header,Telehealth & Digital Health,10,14,71.4,45.4,88.3,47.5,163.8,26.7,1005.7,6.592220923736522e-11,1.3184441847473044e-10
+Stratum B: No Detected CDN Header,Hospital Public Web Portals,10,19,52.6,31.7,72.7,35.0,72.8,13.8,383.4,4.037146526693526e-09,4.037146526693526e-09
+Stratum B: No Detected CDN Header,Production Hospital FHIR APIs,2,133,1.5,0.4,5.3,1.0,1.0,Ref,Ref,1.0,1.0

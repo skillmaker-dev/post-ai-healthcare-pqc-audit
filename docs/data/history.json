@@ -1,7 +1,7 @@
 {
   "protocol": "OpenSSL 3.5+ Non-Invasive Clinical PQC TLS Audit (X25519MLKEM768)",
   "note": "Aggregated cohort-level counts only; individual hospital hostnames are intentionally omitted.",
-  "updated_utc": "2026-12-09T12:07:02.820331+00:00",
+  "updated_utc": "2026-12-14T06:24:36.791359+00:00",
   "snapshots": [
     {
       "date": "2026-12-03",
@@ -116,6 +116,64 @@
           "pqc": 8,
           "rate_pct": 5.8,
           "tls12_only": 111
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "timestamp_utc": "2026-12-14T06:24:36.791359+00:00",
+      "label": "weekly_20261214",
+      "total_listed": 380,
+      "reachable": 370,
+      "pqc_ready": 170,
+      "pqc_rate_pct": 45.9,
+      "tls13_count": 217,
+      "tls12_count": 153,
+      "cdn_mediated": {
+        "total": 132,
+        "pqc": 132,
+        "rate_pct": 100.0
+      },
+      "non_cdn": {
+        "total": 238,
+        "pqc": 38,
+        "rate_pct": 16.0
+      },
+      "certificates": {
+        "inspected": 269,
+        "pqc": 0,
+        "rsa": 176,
+        "ecdsa_p256": 91,
+        "uninspected": 101
+      },
+      "cohorts": {
+        "healthcare_ai_llm": {
+          "listed": 75,
+          "reachable": 74,
+          "pqc": 69,
+          "rate_pct": 93.2,
+          "tls12_only": 1
+        },
+        "telehealth_digital_health": {
+          "listed": 65,
+          "reachable": 65,
+          "pqc": 61,
+          "rate_pct": 93.8,
+          "tls12_only": 2
+        },
+        "hospital_web_portal": {
+          "listed": 40,
+          "reachable": 40,
+          "pqc": 31,
+          "rate_pct": 77.5,
+          "tls12_only": 4
+        },
+        "hospital_fhir_api": {
+          "listed": 200,
+          "reachable": 191,
+          "pqc": 9,
+          "rate_pct": 4.7,
+          "tls12_only": 146
         }
       }
     }
